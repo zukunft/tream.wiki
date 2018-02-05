@@ -1,0 +1,2 @@
+## Events
+Everything detected by the system that needs a user action is called „Events“. This could be a trade size difference between TREAM and the Bank account, this could be a suggested portfolio reconciliation, an internal system error or a suggestion to change the asset allocation.
