@@ -1,0 +1,1 @@
+For use it on the iPad, please disable the popup blocker in settings / safari, which is switched on be default.
